@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Monitor SENA · Conflictividad nacional</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="ms">
+  <header class="ms-top" id="inicio">
+    <div class="ms-wrap ms-top-in">
+      <div class="ms-brand">
+        <span class="ms-dot" aria-hidden="true"></span>
+        <span class="ms-brand-t">Monitor SENA<small>Conflictividad nacional</small></span>
+      </div>
+      <nav class="ms-nav" aria-label="Secciones">
+        <a href="#alertas">Alertas</a>
+        <a href="#mapa">Mapa</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#cronologia">Cronología</a>
+        <a href="#sindicatos">Sindicatos</a>
+        <a href="#actores">Actores</a>
+        <a href="#medios">Medios</a>
+        <a href="#cuentas">Cuentas</a>
+      </nav>
+      <span class="ms-cut"><span class="ms-live" aria-hidden="true"></span><span data-draw="corte" data-source="estado" data-field="corte" data-row="0">—</span></span>
+    </div>
+  </header>
+
+  <section class="ms-hero" id="resumen">
+    <div class="ms-wrap">
+      <p class="ms-kick">Barrido nacional · Instagram, X, Facebook, TikTok y medios</p>
+      <h1 class="ms-h1" data-draw="titular" data-source="estado" data-field="titular" data-row="0">—</h1>
+      <p class="ms-lead" data-draw="bajada" data-source="estado" data-field="bajada" data-row="0">—</p>
+
+      <div class="ms-hero-g">
+        <div class="ms-cd" id="cuenta-regresiva">
+          <span class="ms-cd-k">Faltan para la</span>
+          <b class="ms-cd-t" data-draw="hito" data-source="estado" data-field="proximo_hito_txt" data-row="0">—</b>
+          <div class="ms-cd-row" data-draw="cd"></div>
+        </div>
+        <div class="ms-kpis" id="cifras">
+          <div class="ms-kpi"><b data-draw="kv" data-source="totales" data-field="centros" data-row="0">—</b><span>centros de formación</span></div>
+          <div class="ms-kpi"><b data-draw="kv" data-source="totales" data-field="regionales" data-row="0">—</b><span>regionales</span></div>
+          <div class="ms-kpi k-hoy"><b data-draw="kv" data-source="totales" data-field="hoy" data-row="0">—</b><span>regionales con alerta hoy</span></div>
+          <div class="ms-kpi k-alto"><b data-draw="kv" data-source="totales" data-field="alto" data-row="0">—</b><span>en riesgo alto</span></div>
+          <div class="ms-kpi"><b data-draw="kv" data-source="totales" data-field="seguimiento" data-row="0">—</b><span>en seguimiento</span></div>
+          <div class="ms-kpi"><b data-draw="kv" data-source="totales" data-field="cuentas" data-row="0">—</b><span>cuentas en seguimiento</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms-sec" id="alertas">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Qué vigilar</p>
+          <h2 class="ms-h2">Alertas</h2>
+        </div>
+        <p class="ms-sd">Lo que sale de cuentas de aprendices va como posible alerta. Cada tarjeta dice de dónde viene.</p>
+      </div>
+      <div class="ms-al" data-draw="alertas" data-source="alertas"></div>
+    </div>
+  </section>
+
+  <section class="ms-sec ms-alt" id="mapa">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">33 regionales · 117 centros</p>
+          <h2 class="ms-h2">Mapa nacional de riesgo</h2>
+        </div>
+        <p class="ms-sd">Toca una regional para ver su señal y sus centros de formación.</p>
+      </div>
+      <div class="ms-map-g">
+        <div class="ms-map-box">
+          <div class="ms-map" data-draw="mapa" data-source="mapa regionales"></div>
+          <div class="ms-leg">
+            <span><i class="lv-hoy"></i>Alerta hoy</span>
+            <span><i class="lv-alto"></i>Riesgo alto</span>
+            <span><i class="lv-seguimiento"></i>En seguimiento</span>
+            <span><i class="lv-sin"></i>Sin señal en el barrido</span>
+          </div>
+        </div>
+        <aside class="ms-panel" id="regional" data-draw="panel" data-source="regionales centros cuentas medios lideres"></aside>
+      </div>
+
+      <h3 class="ms-h3" id="tabla-regionales">Todas las regionales</h3>
+      <div class="ms-tw">
+        <table class="ms-tb" data-source="regionales" data-row-key="regional">
+          <thead><tr>
+            <th data-field="regional">Regional</th>
+            <th data-field="zona">Zona</th>
+            <th data-field="centros" class="num">Centros</th>
+            <th data-field="nivel">Estado</th>
+            <th data-field="senal">Señal</th>
+          </tr></thead>
+          <tbody data-draw="tabla"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms-sec" id="agenda">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Lo que viene</p>
+          <h2 class="ms-h2">Agenda</h2>
+        </div>
+        <p class="ms-sd">Fechas que pueden detonar asambleas, plantones o cierres.</p>
+      </div>
+      <div class="ms-ag" data-draw="agenda" data-source="agenda"></div>
+    </div>
+  </section>
+
+  <section class="ms-sec ms-alt" id="cronologia">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Desde la llegada de la nueva dirección</p>
+          <h2 class="ms-h2">Cronología</h2>
+        </div>
+      </div>
+      <div class="ms-fl" data-draw="ev-filtros"></div>
+      <ol class="ms-tl" data-draw="eventos" data-source="eventos"></ol>
+    </div>
+  </section>
+
+  <section class="ms-sec" id="sindicatos">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Mapa de organizaciones</p>
+          <h2 class="ms-h2">Sindicatos y organizaciones de aprendices</h2>
+        </div>
+        <p class="ms-sd">Quince organizaciones sindicales aparecen en la negociación colectiva o en cartas públicas; SINDESENA es la que mueve la conflictividad. Abajo, sus líderes con cargo público por regional.</p>
+      </div>
+      <div class="ms-org" data-draw="orgs" data-source="organizaciones"></div>
+      <h3 class="ms-h3">Líderes sindicales</h3>
+      <p class="ms-src">Cargos públicos tomados de comunicados del sindicato y de medios. Los que dicen 2024 hay que confirmarlos: las juntas pueden haber cambiado.</p>
+      <div class="ms-cu-f" data-draw="ld-filtros" data-source="lideres"></div>
+      <div class="ms-tw">
+        <table class="ms-tb" data-source="lideres" data-row-key="nombre">
+          <thead><tr>
+            <th data-field="nombre">Nombre</th>
+            <th data-field="rol">Cargo</th>
+            <th data-field="regional">Regional</th>
+            <th data-field="vigencia">Dato de</th>
+            <th data-field="fuente">Fuente</th>
+          </tr></thead>
+          <tbody data-draw="lideres"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms-sec ms-alt" id="actores">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Quién habla del SENA</p>
+          <h2 class="ms-h2">Actores clave</h2>
+        </div>
+        <p class="ms-sd">Gobierno, Congreso, concejos, voces de opinión y medios que hoy marcan la conversación.</p>
+      </div>
+      <div class="ms-fl" data-draw="ac-filtros"></div>
+      <div class="ms-act" data-draw="actores" data-source="actores"></div>
+    </div>
+  </section>
+
+  <section class="ms-sec" id="medios">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Para saber qué está pasando</p>
+          <h2 class="ms-h2">Medios</h2>
+        </div>
+        <p class="ms-sd">Nacionales, regionales, públicos y alternativos, por regional. La nota dice si ya cubrieron el SENA en este ciclo.</p>
+      </div>
+      <div class="ms-cu-f" data-draw="md-filtros" data-source="medios"></div>
+      <p class="ms-cu-n" data-draw="md-n" data-source="medios">—</p>
+      <div class="ms-md" data-draw="medios" data-source="medios"></div>
+    </div>
+  </section>
+
+  <section class="ms-sec ms-alt" id="cuentas">
+    <div class="ms-wrap">
+      <div class="ms-sh">
+        <div>
+          <p class="ms-eye">Para el barrido diario</p>
+          <h2 class="ms-h2">Cuentas en seguimiento</h2>
+        </div>
+        <p class="ms-sd">Subdirectivas sindicales, capítulos de COES, aprendices, cuentas oficiales, Congreso y medios en las 33 regionales. Instagram (publicaciones e historias), X, Facebook y TikTok.</p>
+      </div>
+      <div class="ms-cutot" data-draw="cu-totales" data-source="cuentas"></div>
+      <h3 class="ms-h3">Dónde están las cuentas</h3>
+      <p class="ms-src">Cuentas por regional y por red. Toca una regional para ver solo sus cuentas en la lista de abajo.</p>
+      <div class="ms-tw ms-cob">
+        <table class="ms-tb" data-source="cuentas regionales" data-row-key="regional">
+          <thead><tr>
+            <th data-field="regional">Regional</th>
+            <th data-field="instagram">Instagram</th>
+            <th data-field="x">X</th>
+            <th data-field="facebook">Facebook</th>
+            <th data-field="tiktok">TikTok</th>
+            <th data-field="total">Total</th>
+          </tr></thead>
+          <tbody data-draw="cu-cobertura"></tbody>
+        </table>
+      </div>
+      <h3 class="ms-h3" id="lista-cuentas">Lista de cuentas</h3>
+      <div class="ms-cu-f" data-draw="cu-filtros" data-source="cuentas"></div>
+      <p class="ms-cu-n" data-draw="cu-n" data-source="cuentas">—</p>
+      <div class="ms-tw">
+        <table class="ms-tb" data-source="cuentas" data-row-key="red,cuenta">
+          <thead><tr>
+            <th data-field="red">Red</th>
+            <th data-field="cuenta">Cuenta</th>
+            <th data-field="quien">Quién es</th>
+            <th data-field="regional">Regional</th>
+            <th data-field="tipo">Tipo</th>
+            <th data-field="ultimo">Lo último visto</th>
+          </tr></thead>
+          <tbody data-draw="cuentas"></tbody>
+        </table>
+      </div>
+
+      <details class="ms-sig" id="siglas">
+        <summary>Siglas usadas en el monitor</summary>
+        <div class="ms-sig-g" data-draw="siglas" data-source="siglas"></div>
+      </details>
+      <p class="ms-foot">Monitor de seguimiento para análisis interno. Basado en publicaciones públicas y medios; no es una pieza institucional del SENA. Fuente del listado de centros: listado de centros de formación del programa SENNOVA publicado como anexo por Fiducoldex.</p>
+    </div>
+  </section>
+</div>
+
+<script src="js/d3.min.js"></script>
+<script src="data/datos.js"></script>
+<script src="js/dash.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
