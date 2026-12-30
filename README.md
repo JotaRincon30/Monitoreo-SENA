@@ -25,7 +25,7 @@ Tablero de seguimiento de la conflictividad en el SENA (Servicio Nacional de Apr
 
 ## Corte de esta versión
 
-29 de diciembre de 2026, 11:45 p. m. (hora de Colombia).
+30 de diciembre de 2026, 6:30 a. m. (hora de Colombia).
 
 ## Licencias
 
