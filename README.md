@@ -25,7 +25,7 @@ Tablero de seguimiento de la conflictividad en el SENA (Servicio Nacional de Apr
 
 ## Corte de esta versión
 
-1 de enero de 2027, 6:30 p. m. (hora de Colombia).
+2 de enero de 2027, 6:30 a. m. (hora de Colombia).
 
 ## Licencias
 
